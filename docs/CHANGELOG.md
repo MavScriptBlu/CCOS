@@ -2,6 +2,11 @@
 
 Database and design decisions, newest first.
 
+## 2026-12-23 · Shared rules for Claude Code
+
+- Added `CLAUDE.md` and `.claude/settings.json` for anyone on the team using Claude Code. They point at the rules we already have in `docs/CODING_STANDARDS.md`, let it build and test without asking, and block it from reading `.env`.
+- No change to the website, the API or the database.
+
 ## 2026-12-04 · CAR-97 attendee quantities
 
 - Who's coming groups live tickets into one row per customer, purchase-time ticket name and order status, with a `quantity` in the attendee response. Different statuses for the same customer and ticket type remain separate rows; canceled registrations and registrations on canceled orders stay excluded.
