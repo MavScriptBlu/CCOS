@@ -84,7 +84,10 @@ Then open the website, create an account, and log in.
 
 ## 5. Our live setup on Azure (CAR-98, CAR-53)
 
-This is what's actually running right now, built from the steps in
+> **Not running anymore.** This was the class Azure setup, and it's done. I kept this part as a
+> record of what worked, in case CCOS gets hosted again.
+
+This is what was running, built from the steps in
 [DEPLOYMENT_AZURE.md](./DEPLOYMENT_AZURE.md). If you change anything in Azure, update this table
 too so the next person isn't guessing.
 
@@ -175,7 +178,10 @@ Do the API first so the website never talks to an older API than it expects. The
 
 ### Sending new code up from GitHub
 
-Two workflows do the same thing as above, without the zipping:
+> The deploy workflows are gone from the repo (2026-12-24), since there's nothing to deploy to.
+> They're still in the git history if you want them back.
+
+Two workflows did the same thing as above, without the zipping:
 
 - `.github/workflows/deploy-api.yml` sends `backend/CCOS.Api` to `ccos-api-caret26`
 - `.github/workflows/deploy-web.yml` sends `frontend/CCOS.Web` to `ccos-web-caret26`

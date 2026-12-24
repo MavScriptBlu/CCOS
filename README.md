@@ -2,7 +2,7 @@
 
 [![Codacy Badge](https://app.codacy.com/project/badge/Grade/2475183df0864c119ed10ff384c69e47)](https://app.codacy.com/gh/MavScriptBlu/TeamCaret/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)
 
-**Live site:** <https://ccos-web-caret26.azurewebsites.net/>
+**Live site:** not hosted right now. It ran on the class Azure setup, and that's done. You can still [run it locally](#run-it-locally).
 
 CCOS is the online store and event system for the Cyber Cougars club. Members and guests buy club
 merch and event tickets in one cart. Officers run the club from the same site: they add products and
@@ -42,13 +42,13 @@ Browser
   -> CCOS.Api        ASP.NET Core Web API (sign-in tokens, officer-only routes)
   -> Repositories    the queries and business rules (stock, seat limits, order status)
   -> CCOS.Data       Entity Framework Core models and migrations
-  -> PostgreSQL      Azure Database for PostgreSQL in production, a Docker container locally
+  -> PostgreSQL      a Docker container locally
 ```
 
 - **.NET 10** for every project. The website never touches the database. It only calls the API,
   and both sides share request and response types from `shared/CCOS.Shared`.
 - **ASP.NET Core Identity** for accounts, with officer and member roles. The API only takes bearer tokens.
-- **Azure App Service** hosts the website and the API (setup in `docs/DEPLOYMENT_AZURE.md`).
+- **Hosting:** none right now. `docs/DEPLOYMENT.md` covers putting it on any host, and `docs/DEPLOYMENT_AZURE.md` is how it ran on Azure for class.
 - **Testing:** 500+ xUnit tests across the API, the data layer and the website. Some run against
   real PostgreSQL to catch race conditions, like two people buying the last ticket.
 - **GitHub Actions** builds, checks formatting, runs every test, and starts the whole app in

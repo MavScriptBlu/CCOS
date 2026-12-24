@@ -85,7 +85,10 @@ still there next time and everyone on the same database sees the same data.
 
 ## Connect to the Azure database
 
-The live site uses its own PostgreSQL on Azure (CAR-53). Docker is still the one you use for
+> **Not running anymore.** The class Azure setup is done, so use the Docker database. This part is
+> only here as a record.
+
+The live site used its own PostgreSQL on Azure (CAR-53). Docker is still the one you use for
 everyday work, so nothing above changes. You only need this to look at live data, run a
 migration by hand, or set up the first officer.
 
