@@ -2,6 +2,13 @@
 
 Database and design decisions, newest first.
 
+## 2026-12-24 · No more Azure deploys, and my own Claude rules
+
+- Took out the four deploy workflows. They sent the API and website to the class Azure setup, and every push to `Dev` was failing with "No credentials found". `ci.yml` stays, so the build, formatting check and tests still run.
+- `README.md`, `docs/DEPLOYMENT.md` and `backend/README.md` say CCOS isn't hosted right now. The Azure steps are still there as a record.
+- CCOS is my project now, so `CLAUDE.md` has my rules instead of the shared team ones.
+- No change to the website, the API or the database.
+
 ## 2026-12-23 · Shared rules for Claude Code
 
 - Added `CLAUDE.md` and `.claude/settings.json` for anyone on the team using Claude Code. They point at the rules we already have in `docs/CODING_STANDARDS.md`, let it build and test without asking, and block it from reading `.env`.
